@@ -1,0 +1,22 @@
+# Ignore the trained random forest model
+random_forest_model.pkl
+
+# Project-specific path (backend)
+/food-health-analyzer/backend/random_forest_model.pkl
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.egg
+
+# Node modules
+node_modules/
